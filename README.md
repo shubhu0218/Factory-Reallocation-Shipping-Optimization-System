@@ -1,0 +1,2 @@
+# Factory Reallocation
+**Factory Reallocation & Shipping Optimization Recommendation System**  A data-driven analytics project that helps optimize factory-to-product allocation and improve shipping efficiency. Using Exploratory Data Analysis (EDA), machine learning insights, and an interactive Streamlit dashboard, the system identifies cost-saving opportunities, analyzes shipping performance, and recommends optimal factory reallocations to enhance profitability and operational efficiency.  **Tech Stack:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Streamlit.
