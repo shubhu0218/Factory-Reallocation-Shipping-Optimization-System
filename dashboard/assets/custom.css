@@ -1,0 +1,118 @@
+/* Import Outfit / Inter Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap');
+
+/* Main structural overrides */
+.stApp {
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 600;
+}
+
+/* Premium Card container styles */
+.kpi-container {
+    background: #0f172a;
+    border: 1px solid #1e293b;
+    border-radius: 12px;
+    padding: 24px;
+    margin: 10px 0;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    transition: all 0.3s ease;
+}
+
+.kpi-container:hover {
+    transform: translateY(-2px);
+    border-color: #3b82f6;
+    box-shadow: 0 10px 15px -3px rgb(59 130 246 / 0.15);
+}
+
+.kpi-title {
+    font-size: 14px;
+    font-weight: 500;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+}
+
+.kpi-val {
+    font-size: 32px;
+    font-weight: 800;
+    color: #f8fafc;
+    line-height: 1;
+}
+
+.kpi-delta-up {
+    color: #10b981;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+.kpi-delta-down {
+    color: #ef4444;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+/* Custom banners and status alerts */
+.alert-card {
+    border-left: 5px solid;
+    padding: 16px 20px;
+    border-radius: 6px;
+    margin: 12px 0;
+}
+
+.alert-success {
+    background-color: rgba(16, 185, 129, 0.1);
+    border-color: #10b981;
+    color: #a7f3d0;
+}
+
+.alert-warning {
+    background-color: rgba(245, 158, 11, 0.1);
+    border-color: #f59e0b;
+    color: #fde68a;
+}
+
+.alert-error {
+    background-color: rgba(239, 68, 68, 0.1);
+    border-color: #ef4444;
+    color: #fecaca;
+}
+
+/* Styled sidebar custom headers */
+.sidebar .sidebar-content {
+    background-color: #0b0f19;
+}
+
+/* Dynamic glow divider */
+.gradient-bar {
+    height: 4px;
+    background: linear-gradient(90deg, #3b82f6 0%, #8b5cf6 50%, #ec4899 100%);
+    border-radius: 2px;
+    margin: 20px 0;
+}
+
+/* Table overrides */
+.dataframe {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    color: #f8fafc !important;
+}
+
+.dataframe th {
+    background-color: #1e293b !important;
+    color: #94a3b8 !important;
+    font-weight: 600 !important;
+    padding: 10px !important;
+    text-align: left !important;
+}
+
+.dataframe td {
+    padding: 10px !important;
+    border-bottom: 1px solid #1e293b !important;
+}
