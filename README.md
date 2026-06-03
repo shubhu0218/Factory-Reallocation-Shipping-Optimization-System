@@ -3,7 +3,6 @@
 <img width="955" height="488" alt="image" src="https://github.com/user-attachments/assets/a7701217-c157-4b81-a073-4e1b5297bdbc" />
 <img width="955" height="495" alt="image" src="https://github.com/user-attachments/assets/03a206fb-b419-4127-8aa8-d83e3137a1d7" />
 <img width="959" height="497" alt="image" src="https://github.com/user-attachments/assets/d90e9de8-1317-4d9d-8c51-d554b8172388" />
-<img width="959" height="497" alt="Nassau Candy Distributor" src="https://github.com/user-attachments/assets/795f0c6c-f4cb-4283-bc39-1da8a9e2d9a8" />
 # Nassau Candy Factory Reallocation & Shipping Optimization Recommendation System
 
 An industry-grade logistics control tower, predictive delay engine, and multi-criteria optimization system built for **Nassau Candy Distributor**. 
